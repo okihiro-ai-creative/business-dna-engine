@@ -1,0 +1,2 @@
+# Gemini API keys, one per line. Copy to config/gemini_api_keys.txt and fill with your own keys.
+YOUR_GEMINI_API_KEY

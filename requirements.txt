@@ -1,0 +1,7 @@
+# YouTube Data Engine - Requirements
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+pathlib
+requests
+pyyaml
