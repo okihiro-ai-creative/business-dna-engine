@@ -1,8 +1,8 @@
 # business-dna-engine
 
-Created by OKIHIRO — AI自動化ワークフローを100個以上開発・運用しています。
+Created by OKIHIRO — AI自動化ワークフローを130個以上開発・運用しています。
 
-`business-dna-engine` は、YouTube Analytics CSV、WordPress REST API、任意の事業データを統合し、ビジネス分析用のMarkdownレポートを生成するAIエージェント向けスキルです。
+`business-dna-engine` は、YouTube Analytics CSV、WordPress REST API等の運営データを統合し、分析用のMarkdownレポートを生成するAIエージェント向けスキルです。
 
 ## 何ができるか
 

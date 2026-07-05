@@ -1,13 +1,13 @@
 ---
 name: business-dna-engine
-description: YouTube Analytics CSV、WordPress REST API、任意の外部データを統合し、ビジネス分析用DNAファイルを更新する汎用スキル。
+description: YouTube Analytics CSV、WordPress REST API、任意の外部データを統合し、運営分析用DNAファイルを更新する汎用スキル。
 ---
 
 # Business DNA Engine
 
 ## 目的
 
-利用者自身のYouTube Analytics CSV、WordPressサイト、任意の事業データを集約し、`output/_Business_DNA/` 配下に分析用Markdownを生成する。
+利用者自身のYouTube Analytics CSV、WordPressサイト、任意の運営データを集約し、`output/_Business_DNA/` 配下に分析用Markdownを生成する。
 
 ## 入力
 
